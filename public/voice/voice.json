@@ -1,0 +1,170 @@
+{
+ "female": {
+  "지금 서울 기온은 1°예요": {
+   "hash": "5e76b9ad5ee8aff5f9c8d2993c0ebf1a27c4e75e",
+   "file": "voice/female-5e76b9ad5e-1794.wav",
+   "seconds": 1.794,
+   "spoken": "지금 서울 기온은 일도예요",
+   "weights": [
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  "오늘은 -6°에서 3°까지예요": {
+   "hash": "68cc56a9e3495ae9aab93ec39df1d13ab9bbd51b",
+   "file": "voice/female-68cc56a9e3-2315.wav",
+   "seconds": 2.315,
+   "spoken": "오늘은 영하 육도에서 삼도까지예요",
+   "weights": [
+    3,
+    6,
+    6
+   ]
+  },
+  "어제부터 일주일 날씨예요": {
+   "hash": "1058a1ad8fc93d0bcd958885fb31039c98b52fea",
+   "file": "voice/female-1058a1ad8f-1674.wav",
+   "seconds": 1.674,
+   "spoken": "어제부터 일주일 날씨예요",
+   "weights": [
+    4,
+    3,
+    4
+   ]
+  },
+  "2027년 새해 첫날부터 추운 날씨가 시작돼요": {
+   "hash": "c9f6e66d14b89a97f9e05f1ccd4652ee365d3de6",
+   "file": "voice/female-c9f6e66d14-3506.wav",
+   "seconds": 3.506,
+   "spoken": "이천이십칠년 새해 첫날부터 추운 날씨가 시작돼요",
+   "weights": [
+    6,
+    2,
+    4,
+    2,
+    3,
+    4
+   ]
+  },
+  "1일 금요일 최저 -13°예요": {
+   "hash": "08181edfcdcf4b486de86567de0c8f1b47f21311",
+   "file": "voice/female-08181edfcd-2076.wav",
+   "seconds": 2.076,
+   "spoken": "일일 금요일 최저 영하 십삼도예요",
+   "weights": [
+    2,
+    3,
+    2,
+    7
+   ]
+  },
+  "따뜻하게 챙겨 입으세요": {
+   "hash": "7f0e46898920abffc72548d36eeba2761ee7c54f",
+   "file": "voice/female-7f0e468989-1703.wav",
+   "seconds": 1.703,
+   "spoken": "따뜻하게 챙겨 입으세요",
+   "weights": [
+    4,
+    2,
+    4
+   ]
+  },
+  "다시봄의 주간의 날씨입니다.": {
+   "hash": "32cafec7d67073c462a78e9f869a36628e205e64",
+   "file": "voice/female-32cafec7d6-1854.wav",
+   "seconds": 1.854,
+   "spoken": "다시봄의 주간의 날씨입니다.",
+   "weights": [
+    4,
+    3,
+    5
+   ]
+  }
+ },
+ "male": {
+  "지금 서울 기온은 1°예요": {
+   "hash": "24aa03f8328f5b07e34dd44bcf0c1c6b7444cf68",
+   "file": "voice/male-24aa03f832-1572.wav",
+   "seconds": 1.572,
+   "spoken": "지금 서울 기온은 일도예요",
+   "weights": [
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  "오늘은 -6°에서 3°까지예요": {
+   "hash": "8ee4dcaad40cdc4f81a7fd141fd106bdf26b38d2",
+   "file": "voice/male-8ee4dcaad4-2518.wav",
+   "seconds": 2.518,
+   "spoken": "오늘은 영하 육도에서 삼도까지예요",
+   "weights": [
+    3,
+    6,
+    6
+   ]
+  },
+  "어제부터 일주일 날씨예요": {
+   "hash": "17c41e2e898788b61ad044c95b06a898261e04db",
+   "file": "voice/male-17c41e2e89-2056.wav",
+   "seconds": 2.056,
+   "spoken": "어제부터 일주일 날씨예요",
+   "weights": [
+    4,
+    3,
+    4
+   ]
+  },
+  "2027년 새해 첫날부터 추운 날씨가 시작돼요": {
+   "hash": "2b556a9a8684ce578fd802d2667d26ca3b94f54f",
+   "file": "voice/male-2b556a9a86-3524.wav",
+   "seconds": 3.524,
+   "spoken": "이천이십칠년 새해 첫날부터 추운 날씨가 시작돼요",
+   "weights": [
+    6,
+    2,
+    4,
+    2,
+    3,
+    4
+   ]
+  },
+  "1일 금요일 최저 -13°예요": {
+   "hash": "64ca9e3db127691bfe900467fc5dd8cdd631f58a",
+   "file": "voice/male-64ca9e3db1-2063.wav",
+   "seconds": 2.063,
+   "spoken": "일일 금요일 최저 영하 십삼도예요",
+   "weights": [
+    2,
+    3,
+    2,
+    7
+   ]
+  },
+  "따뜻하게 챙겨 입으세요": {
+   "hash": "3329e9a236c9b72d65de1b28fc08798ab95e1a9c",
+   "file": "voice/male-3329e9a236-1625.wav",
+   "seconds": 1.625,
+   "spoken": "따뜻하게 챙겨 입으세요",
+   "weights": [
+    4,
+    2,
+    4
+   ]
+  },
+  "다시봄의 주간의 날씨입니다.": {
+   "hash": "19b8b583d66a5feaf3162b54690fcb0934427db9",
+   "file": "voice/male-19b8b583d6-2201.wav",
+   "seconds": 2.201,
+   "spoken": "다시봄의 주간의 날씨입니다.",
+   "weights": [
+    4,
+    3,
+    5
+   ]
+  }
+ }
+}
