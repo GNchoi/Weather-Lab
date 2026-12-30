@@ -1,0 +1,116 @@
+{
+ "place": "서울",
+ "isFallback": false,
+ "observedAt": "12월 29일 11:20",
+ "kind": "clear",
+ "label": "맑음",
+ "night": false,
+ "temp": 1,
+ "feels": 1,
+ "low": -6,
+ "high": 3,
+ "humidity": 36,
+ "wind": 1,
+ "hours": [
+  {
+   "time": "12시",
+   "kind": "clear",
+   "night": false,
+   "temp": 1,
+   "pop": 0
+  },
+  {
+   "time": "15시",
+   "kind": "clear",
+   "night": false,
+   "temp": 2,
+   "pop": 0
+  },
+  {
+   "time": "18시",
+   "kind": "clear",
+   "night": true,
+   "temp": 0,
+   "pop": 0
+  },
+  {
+   "time": "21시",
+   "kind": "clear",
+   "night": true,
+   "temp": -3,
+   "pop": 0
+  }
+ ],
+ "days": [
+  {
+   "name": "어제",
+   "month": 12,
+   "date": 28,
+   "kind": "snow",
+   "low": -2,
+   "high": 3,
+   "pop": 62,
+   "rain": 1
+  },
+  {
+   "name": "오늘",
+   "month": 12,
+   "date": 29,
+   "kind": "clear",
+   "low": -6,
+   "high": 3,
+   "pop": 2,
+   "rain": 0
+  },
+  {
+   "name": "내일",
+   "month": 12,
+   "date": 30,
+   "kind": "clouds",
+   "low": -4,
+   "high": 5,
+   "pop": 0,
+   "rain": 0
+  },
+  {
+   "name": "목요일",
+   "month": 12,
+   "date": 31,
+   "kind": "snow",
+   "low": -9,
+   "high": 2,
+   "pop": 93,
+   "rain": 5.1
+  },
+  {
+   "name": "금요일",
+   "month": 1,
+   "date": 1,
+   "kind": "clouds",
+   "low": -13,
+   "high": -6,
+   "pop": 0,
+   "rain": 0
+  },
+  {
+   "name": "토요일",
+   "month": 1,
+   "date": 2,
+   "kind": "clouds",
+   "low": -9,
+   "high": -2,
+   "pop": 2,
+   "rain": 0
+  },
+  {
+   "name": "일요일",
+   "month": 1,
+   "date": 3,
+   "kind": "snow",
+   "low": -11,
+   "high": 0,
+   "pop": 27,
+   "rain": 0.9
+  }
+ ]
+}

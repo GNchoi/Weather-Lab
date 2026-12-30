@@ -4,3 +4,6 @@ out/
 .env.*
 tts-model/
 *.zip
+
+public/*.mp3
+public/*.wav

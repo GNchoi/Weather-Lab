@@ -1,0 +1,123 @@
+{
+ "place": "서울",
+ "isFallback": false,
+ "observedAt": "12월 31일 08시",
+ "kind": "clouds",
+ "label": "흐림",
+ "night": false,
+ "temp": -1,
+ "feels": -4,
+ "low": -8,
+ "high": 3,
+ "humidity": 77,
+ "wind": 0.9,
+ "hours": [
+  {
+   "time": "9시",
+   "kind": "clouds",
+   "night": false,
+   "temp": 0,
+   "pop": 2
+  },
+  {
+   "time": "12시",
+   "kind": "clouds",
+   "night": false,
+   "temp": 2,
+   "pop": 16
+  },
+  {
+   "time": "15시",
+   "kind": "rain",
+   "night": false,
+   "temp": 1,
+   "pop": 37
+  },
+  {
+   "time": "18시",
+   "kind": "rain",
+   "night": true,
+   "temp": 1,
+   "pop": 43
+  }
+ ],
+ "days": [
+  {
+   "name": "어제",
+   "weekday": "수요일",
+   "month": 12,
+   "date": 30,
+   "kind": "clouds",
+   "low": -6,
+   "high": 4,
+   "pop": 0,
+   "rain": 0
+  },
+  {
+   "name": "오늘",
+   "weekday": "목요일",
+   "month": 12,
+   "date": 31,
+   "kind": "snow",
+   "low": -8,
+   "high": 3,
+   "pop": 45,
+   "rain": 2.9
+  },
+  {
+   "name": "내일",
+   "weekday": "금요일",
+   "month": 1,
+   "date": 1,
+   "kind": "clouds",
+   "low": -13,
+   "high": -7,
+   "pop": 2,
+   "rain": 0
+  },
+  {
+   "name": "토요일",
+   "weekday": "토요일",
+   "month": 1,
+   "date": 2,
+   "kind": "clouds",
+   "low": -10,
+   "high": -3,
+   "pop": 2,
+   "rain": 0
+  },
+  {
+   "name": "일요일",
+   "weekday": "일요일",
+   "month": 1,
+   "date": 3,
+   "kind": "snow",
+   "low": -12,
+   "high": -1,
+   "pop": 12,
+   "rain": 0.2
+  },
+  {
+   "name": "월요일",
+   "weekday": "월요일",
+   "month": 1,
+   "date": 4,
+   "kind": "snow",
+   "low": -7,
+   "high": -1,
+   "pop": 12,
+   "rain": 0.1
+  },
+  {
+   "name": "화요일",
+   "weekday": "화요일",
+   "month": 1,
+   "date": 5,
+   "kind": "clear",
+   "low": -10,
+   "high": -2,
+   "pop": 12,
+   "rain": 0
+  }
+ ]
+}
