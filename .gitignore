@@ -7,3 +7,5 @@ tts-model/
 
 public/*.mp3
 public/*.wav
+public/**/*.mp3
+public/**/*.wav
